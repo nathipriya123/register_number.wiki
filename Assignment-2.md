@@ -26,6 +26,15 @@ Q4: Grafana
 3.Create a simple Grafana dashboard that visualizes metrics collected by Prometheus 
 ![image](https://github.com/nathipriya123/register_number/assets/154670155/7f7dd07f-be4e-4a00-9c4c-66324c8fc773)
 
+Q6: Case Studies of Successful DevOps Implementations
+https://drive.google.com/drive/folders/1-s52G68JNg2tz3TQJCGvtoKsfDMkXB1F
+
+Q5: Poster Designing and Presentation
+https://drive.google.com/drive/folders/1-f4xv0wQIlAS1_E_fzgVGLvdFJGHLDPO
+
+
+
+
 
 
 
