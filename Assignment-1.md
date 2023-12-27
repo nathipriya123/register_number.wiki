@@ -66,6 +66,12 @@ Q3: Jenkins
 
 ![Assn1 (3rd-3)](https://github.com/nathipriya123/register_number/assets/154670155/957eed7b-e0de-445e-a9e9-bdc1e4c8f5ee)
 
+Q6: Video Creation Assignment: DevOps in 3 Minutes: 9M Create a concise and engaging 3-minute video that provides a comprehensive overview of any one of the topics in the given syllabus of DevOps. Upload the video in your google drive and share the same with the below mentioned mail IDs.
+
+https://drive.google.com/drive/folders/1-4JJszA_1kz1g09nygsUNUloHZK1IzUg
+
+
+
 
 
  
