@@ -21,6 +21,7 @@ Q1. Virtualization
  ![Assn1 (1qu-4)](https://github.com/nathipriya123/register_number/assets/154670155/8769f33e-ead2-44bc-815a-4011a6824739)
 
  Q2: Git + GitHub 
+
  1.Install Git in the Ubuntu VM and take the screenshot of git version that you have installed. 
 
 ![Assn 1(2qu-1)](https://github.com/nathipriya123/register_number/assets/154670155/ca3f33f6-1540-4f3d-895a-287ba3abc6e5)
@@ -40,6 +41,45 @@ d.Register Number:
 e.Area of Interest:
 ![image](https://github.com/nathipriya123/register_number/assets/154670155/c09e90ef-c956-463d-916b-1a536362ef93)
 5.Add the file to the staging area. 
+![image](https://github.com/nathipriya123/register_number/assets/154670155/db0509d6-9a98-4e55-9b48-159a2c247fa4)
+
+6.Commit the file to the repo.
+![image](https://github.com/nathipriya123/register_number/assets/154670155/b94a59ff-9d51-4cd3-bf4d-7f96424dbf9a)
+
+7.Push the file to the remote repo.
+![Assn 1(2qu-7)](https://github.com/nathipriya123/register_number/assets/154670155/5371d8d1-f35e-4d41-9428-2d2e2be94f30)
+
+
+Q3: Jenkins
+  
+  1.Download and install Jenkins in the Ubuntu VM .
+ 
+![Assn 1(3 jenkins-1)](https://github.com/nathipriya123/register_number/assets/154670155/fe3711ef-689e-4f67-9e69-d1cda88cc3d8)
+
+  2.Configure Jenkins with the user name of your register number and take the screenshot of the homepage 
+  
+![Assn 1(3-2)](https://github.com/nathipriya123/register_number/assets/154670155/3b60ea3a-c3f5-4699-9419-28d23ba4f088)
+   
+   3.Create a freestyle project with the name of REGISTER_NUMBER_CI_JOB to display your register number using echo command
+   
+![Assn 1(3-3)](https://github.com/nathipriya123/register_number/assets/154670155/95385209-3910-4c21-a551-e35200d0621e)
+
+![Assn1 (3rd-3)](https://github.com/nathipriya123/register_number/assets/154670155/957eed7b-e0de-445e-a9e9-bdc1e4c8f5ee)
+
+
+
+ 
+
+
+
+
+
+
+
+ 
+
+
+
 
 
 
