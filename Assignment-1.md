@@ -39,16 +39,29 @@ e.Area of Interest:
 
 5.Add the file to the staging area. 1M
 
+![Assn 1(2qu-5)](https://github.com/nathipriya123/register_number/assets/154670155/e329d34b-9cf1-43e2-b40e-7cedb9818d82)
+
 6.Commit the file to the repo. 1M
-Push the file to the remote repo. 1M 
+
+![Assn 1(2qu- 6th sub)](https://github.com/nathipriya123/register_number/assets/154670155/98ac8943-4c34-4c7d-b3e9-0314717ddebd)
+
+7.Push the file to the remote repo. 1M 
+
+![Assn 1(2qu-7)](https://github.com/nathipriya123/register_number/assets/154670155/24b47072-1457-493e-b200-3a1ac660f196)
 
 
 
 Q3: Jenkins 8M
-1.Download and install Jenkins in the Ubuntu VM 2M
-2.Configure Jenkins with the user name of your register number and take the screenshot of the homepage 3M
-3.Create a freestyle project with the name of REGISTER_NUMBER_CI_JOB to display your register number using echo command 2M
+1.Download and install Jenkins in the Ubuntu VM 
+![Assn 1(3 jenkins-1)](https://github.com/nathipriya123/register_number/assets/154670155/119ae291-3e08-40a5-9b89-2643cc4366dd)
 
+2.Configure Jenkins with the user name of your register number and take the screenshot of the homepage 3M
+![Assn 1(3-2)](https://github.com/nathipriya123/register_number/assets/154670155/ad621af0-8861-4bf6-ba05-46d37760c4ce)
+
+3.Create a freestyle project with the name of REGISTER_NUMBER_CI_JOB to display your register number using echo command 2M
+![image](https://github.com/nathipriya123/register_number/assets/154670155/7955e846-1274-46a0-9f42-15b02888924c)
+
+![Assn1 (3rd-3)](https://github.com/nathipriya123/register_number/assets/154670155/bf6b4d72-ad7c-4aa7-98ca-3115509bc8b9)
 
 
 Q6: Video Creation Assignment: DevOps in 3 Minutes: 9M
