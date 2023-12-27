@@ -25,12 +25,6 @@ Q4: Grafana
 ![image](https://github.com/nathipriya123/register_number/assets/154670155/bf3eef75-13a1-4c56-9d7e-9a62fb74d060)
 3.Create a simple Grafana dashboard that visualizes metrics collected by Prometheus 
 ![image](https://github.com/nathipriya123/register_number/assets/154670155/7f7dd07f-be4e-4a00-9c4c-66324c8fc773)
-Q6: Video Creation Assignment: DevOps in 3 Minutes: 9M
-Create a concise and engaging 3-minute video that provides a comprehensive overview of any one of the topics in the given syllabus of DevOps.
-Upload the video in your google drive and share the same with the below mentioned mail IDs.
-
-https://drive.google.com/drive/folders/1-4JJszA_1kz1g09nygsUNUloHZK1IzUg
-
 
 
 
