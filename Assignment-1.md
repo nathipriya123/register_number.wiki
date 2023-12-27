@@ -31,6 +31,24 @@ Q1. Virtualization
 
 3.Create a remote repo in Github account with the name as register_number. 
 
+![image](https://github.com/nathipriya123/register_number/assets/154670155/9be0830a-5f7b-4650-b9e8-f4c4c5ed5b14)
+4.Create a file with in the format register_number.txt: 
+a.Name:
+b.Department:
+c.Year:
+d.Register Number:
+e.Area of Interest:
+![image](https://github.com/nathipriya123/register_number/assets/154670155/c09e90ef-c956-463d-916b-1a536362ef93)
+5.Add the file to the staging area. 
+
+
+
+
+
+
+
+
+
 
 
 
