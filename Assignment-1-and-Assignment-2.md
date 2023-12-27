@@ -36,5 +36,6 @@ https://drive.google.com/drive/folders/1-f4xv0wQIlAS1_E_fzgVGLvdFJGHLDPO
 
 Q8: Dev.to Post: 
 ![Screenshot 2023-12-27 225906](https://github.com/nathipriya123/register_number/assets/154670155/e0a5b64c-e072-4950-8229-6a0e618dee9a)
+https://dev.to/nathipriya/skaffold-32ac
 
 
