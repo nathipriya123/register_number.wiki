@@ -29,7 +29,7 @@ Q4: Grafana
 ![image](https://github.com/nathipriya123/register_number/assets/154670155/7f7dd07f-be4e-4a00-9c4c-66324c8fc773)
 
 Q6: Case Studies of Successful DevOps Implementations
-https://drive.google.com/drive/folders/1-s52G68JNg2tz3TQJCGvtoKsfDMkXB1F
+https://docs.google.com/presentation/d/1wRxAQm3G_c-G2kSrqdTECc0kaUfwyCZW/edit?usp=sharing&ouid=112443439333615655266&rtpof=true&sd=true
 
 Q5: Poster Designing and Presentation
 https://drive.google.com/drive/folders/1-f4xv0wQIlAS1_E_fzgVGLvdFJGHLDPO
